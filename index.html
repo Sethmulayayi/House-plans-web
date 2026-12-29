@@ -4,15 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="light dark" />
-    <title>Expertise Design Plans | Buy and Sell House Plans</title>
+    <title>Expertise House Plans | Buy and Sell House Plans</title>
     <meta
       name="description"
       content="Browse, buy, and sell house plans and architectural designs, with convenient mobile money payment options for customers in Zambia and beyond."
     />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_ZM" />
-    <meta property="og:site_name" content="Expertise Design Plans" />
-    <meta property="og:title" content="Expertise Design Plans | Buy and Sell House Plans" />
+    <meta property="og:site_name" content="Expertise House Plans" />
+    <meta property="og:title" content="Expertise House Plans | Buy and Sell House Plans" />
     <meta
       property="og:description"
       content="Browse, buy, and sell house plans and architectural designs, with convenient mobile money payment options for customers in Zambia and beyond."
@@ -25,7 +25,7 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Modern luxury house exterior" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Expertise Design Plans | Buy and Sell House Plans" />
+    <meta name="twitter:title" content="Expertise House Plans | Buy and Sell House Plans" />
     <meta
       name="twitter:description"
       content="Browse, buy, and sell house plans and architectural designs, with convenient mobile money payment options for customers in Zambia and beyond."
@@ -37,6 +37,7 @@
     <meta name="twitter:image:alt" content="Modern luxury house exterior" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" />
     <link
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
@@ -47,7 +48,7 @@
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="topbar">
       <div class="container nav">
-        <a href="?page=marketplace" class="brand" aria-label="Expertise Design Plans home">
+        <a href="?page=marketplace" class="brand" aria-label="Expertise House Plans home">
           <span class="brand-mark" aria-hidden="true">
             <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
               <path d="M7 18.5 20 8l13 10.5"></path>
@@ -56,7 +57,7 @@
               <path d="M8.5 32h23"></path>
             </svg>
           </span>
-          <span>Expertise Design Plans</span>
+          <span>Expertise House Plans</span>
         </a>
 
         <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation">
@@ -67,7 +68,8 @@
           <a href="?page=marketplace" data-page="marketplace">Marketplace</a>
           <a href="?page=featured" data-page="featured">Featured</a>
           <a href="?page=upload" data-page="upload">Upload</a>
-          <a href="?page=contact" data-page="contact">Contact</a>
+          <a href="?page=contact" data-page="contact">About</a>
+          <a href="?page=admin" data-page="admin" id="admin-nav-link" hidden>Administration</a>
           <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
             <span aria-hidden="true">◐</span>
             <span class="theme-toggle-label" id="theme-toggle-label">Dark mode</span>
@@ -76,7 +78,22 @@
         </nav>
 
         <div class="nav-actions">
-          <a class="btn btn-primary nav-account-btn" href="#account">Get Started</a>
+          <div class="marketplace-account-shortcuts" id="marketplace-account-shortcuts">
+            <button class="marketplace-shortcut-trigger" id="marketplace-shortcut-trigger" type="button" aria-label="Open account shortcuts" aria-haspopup="true" aria-expanded="false">
+              <span aria-hidden="true">▦</span>
+            </button>
+            <nav class="marketplace-shortcut-menu" id="marketplace-shortcut-menu" aria-label="Account shortcuts" hidden>
+              <a href="?page=account" data-shortcut-view="overview"><span aria-hidden="true">▦</span><strong>Dashboard</strong></a>
+              <a href="?page=marketplace#plans" data-shortcut-view="saved"><span aria-hidden="true">♡</span><strong>Saved plans</strong></a>
+              <a href="?page=upload"><span aria-hidden="true">⇧</span><strong>My listings</strong></a>
+              <a href="?page=purchases"><span aria-hidden="true">▥</span><strong>Purchases</strong></a>
+              <a href="?page=wallet"><span aria-hidden="true">▭</span><strong>Wallet</strong></a>
+              <a href="?page=receipts"><span aria-hidden="true">▤</span><strong>Receipts</strong></a>
+              <a href="?page=account#profile" data-shortcut-view="profile"><span aria-hidden="true">◉</span><strong>Profile &amp; settings</strong></a>
+              <a href="?page=account" id="shortcut-marketplace-login"><span aria-hidden="true">→</span><strong>Sign in</strong></a>
+              <button type="button" id="shortcut-marketplace-logout" hidden><span aria-hidden="true">↪</span><strong>Log out</strong></button>
+            </nav>
+          </div>
         </div>
       </div>
     </header>
@@ -100,8 +117,8 @@
 
             <div class="mini-proof">
               <div class="proof-item">
-                <strong>120+</strong>
-                <span>Design concepts</span>
+                <strong>Browse</strong>
+                <span>House plan designs</span>
               </div>
               <div class="proof-item">
                 <strong>24/7</strong>
@@ -123,8 +140,11 @@
             <div class="visual-card">
               <img
                 src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+                srcset="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80 800w, https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80 1200w"
+                sizes="(max-width: 700px) 630px, 960px"
                 alt="Modern luxury house exterior"
                 fetchpriority="high"
+                decoding="async"
               />
             </div>
 
@@ -148,69 +168,56 @@
 
       <section class="container" id="features" data-page-view="featured" aria-labelledby="features-title">
         <div class="section-head">
-          <h2 class="design-section-title" id="features-title"><span class="heading-highlight">Buy and sell house plans and designs with ease</span></h2>
-          <p>Browse, compare, and sell house plans and design files for homes, businesses, and a range of plot sizes.</p>
+          <div class="featured-intro-copy">
+            <span class="featured-eyebrow">House plan marketplace</span>
+            <h2 class="design-section-title" id="features-title"><span class="heading-highlight">Choose with confidence</span></h2>
+          </div>
+          <p>Compare layouts and file details with the key options in clear view.</p>
         </div>
 
-        <div class="wallet-grid">
-          <article class="wallet-card">
-            <div class="wallet-icon">⌂</div>
-            <h3>Residential plans</h3>
-            <p>From compact homes to luxury villas, explore thoughtful layouts built for comfort, flow, and everyday family living.</p>
-          </article>
-          <article class="wallet-card">
-            <div class="wallet-icon">M</div>
-            <h3>Custom designs</h3>
-            <p>Find or list original floor plans for homes and businesses, with layouts and dimensions clearly shown.</p>
-          </article>
-          <article class="wallet-card">
-            <div class="wallet-icon">✓</div>
-            <h3>Accepted wallets</h3>
-            <p>Pay for design packages and plan purchases using Airtel Money, MTN Mobile Money, Zamtel Money, and direct bank transfers.</p>
-          </article>
-        </div>
+        <div class="feature-overview">
+          <div class="wallet-grid">
+          </div>
 
-        <div class="feature-strip">
-          <article class="feature-box">
-            <div class="icon">⌂</div>
-            <h3>Flexible layouts</h3>
-            <p>Choose open-plan living, private suites, and room arrangements that fit real family routines.</p>
-          </article>
-          <article class="feature-box">
-            <div class="icon">✦</div>
-            <h3>Custom detailing</h3>
-            <p>Personalise materials, finishes, and structural features to match your taste and budget.</p>
-          </article>
-          <article class="feature-box">
-            <div class="icon">▣</div>
-            <h3>Smart efficiency</h3>
-            <p>Thoughtful planning reduces wasted space while maximising comfort, light, and natural flow.</p>
-          </article>
-          <article class="feature-box">
-            <div class="icon">✓</div>
-            <h3>Plan file formats</h3>
-            <p>Find plans supplied in PDF and DWG formats, with file details shown before you enquire.</p>
-          </article>
+          <div class="feature-strip">
+            <article class="feature-box">
+              <div class="icon">⌂</div>
+              <h3>Flexible layouts</h3>
+              <p>Layouts for real family routines.</p>
+            </article>
+            <article class="feature-box">
+              <div class="icon">✦</div>
+              <h3>Custom detailing</h3>
+              <p>Choose finishes and details that fit.</p>
+            </article>
+            <article class="feature-box">
+              <div class="icon">▣</div>
+              <h3>Smart efficiency</h3>
+              <p>Comfortable space with less waste.</p>
+            </article>
+          </div>
         </div>
       </section>
 
       <section id="plans" class="section" data-page-view="marketplace featured" aria-labelledby="plans-title">
         <div class="container">
           <div class="featured-header">
-            <h2 id="plans-title">Featured house plans</h2>
-            <p>Browse plans approved for advertising, compare specifications and file formats, and view each plan's verification status.</p>
+            <div>
+              <h2 id="plans-title">Featured house plans</h2>
+            </div>
+            <p>Browse plans, compare specifications and file formats, and view the details of each listing.</p>
           </div>
 
           <div class="plans-filters" aria-label="Plan filters">
             <div class="filter-grid">
               <label class="filter-field">
                 <span>Search plans</span>
-                <input id="plan-search" type="text" placeholder="Name, style or plan ID" />
+                <input id="plan-search" type="text" placeholder="Name, style or plan ID" autocomplete="off" />
               </label>
 
               <label class="filter-field">
                 <span>Search by bedroom count</span>
-                <input id="plan-bedrooms" type="search" inputmode="numeric" placeholder="e.g. 4" />
+                <input id="plan-bedrooms" type="search" inputmode="numeric" placeholder="e.g. 4" autocomplete="off" />
               </label>
 
               <label class="filter-field">
@@ -291,7 +298,18 @@
             </fieldset>
           </div>
 
+          <div class="active-filter-chips" id="active-filter-chips" aria-label="Active filters" hidden></div>
+
           <div class="plan-utilities">
+            <label class="plan-sort-field">
+              <span>Sort by</span>
+              <select id="plan-sort">
+                <option value="newest">Newest</option>
+                <option value="price-low">Price: low to high</option>
+                <option value="price-high">Price: high to low</option>
+                <option value="largest-area">Largest area</option>
+              </select>
+            </label>
             <button class="saved-plans-toggle" id="saved-plans-toggle" type="button" aria-pressed="false">
               <span class="saved-plans-label">Saved plans</span>
               <span class="saved-plans-count" id="saved-plans-count">0</span>
@@ -305,20 +323,19 @@
           </div>
 
           <div class="plans-grid">
-            <article class="plan-card" data-plan-title="Willow Creek 4-Bedroom House Plan EDP-001" data-plan-id="EDP-001" data-product-type="residential" data-bedrooms="4" data-price="2390" data-floors="1" data-style="modern">
+            <article class="plan-card" data-council-verification-url="" data-plan-title="Willow Creek 4-Bedroom House Plan EDP-001" data-plan-id="EDP-001" data-product-type="residential" data-bedrooms="4" data-price="2390" data-floors="1" data-style="modern">
               <div class="plan-photo">
-                <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=80" alt="Modern farmhouse exterior" loading="lazy" decoding="async" />
-                <span class="plan-badge">Best seller</span>
-                <button class="quick-buy" type="button" data-plan="Willow Creek, 4-bedroom house plan" data-price="K 2,390">Quick Buy</button>
+                <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=80" srcset="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=480&q=80 480w, https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=720&q=80 720w, https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=80 900w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 980px) calc(50vw - 24px), (max-width: 1232px) calc(33vw - 20px), 380px" alt="Modern farmhouse exterior" loading="lazy" decoding="async" />
+                <span class="plan-badge">House plan</span>
               </div>
               <div class="plan-body">
                 <h3 class="plan-title">Willow Creek 4-Bedroom House Plan · ID EDP-001</h3>
-                <span class="verification-status">Verification pending</span>
                 <span class="product-type-badge">Residential</span>
                 <div class="plan-action-buttons">
                   <button class="plan-action-button" type="button" data-plan-action="favorite" aria-pressed="false">Save plan</button>
                   <button class="plan-action-button" type="button" data-plan-action="compare" aria-pressed="false">Add to compare</button>
                 </div>
+                <a class="council-verification-card-link" href="?page=council">Verify with council</a>
                 <div class="plan-price-row">
                   <span class="plan-price">From K 2,390</span>
                   <div class="plan-rating" data-rating-id="EDP-001" role="group" aria-label="Rate Willow Creek"></div>
@@ -335,20 +352,19 @@
               </div>
             </article>
 
-            <article class="plan-card" data-plan-title="Harbor View 3-Bedroom House Plan EDP-002" data-plan-id="EDP-002" data-product-type="residential" data-bedrooms="3" data-price="1980" data-floors="1" data-style="contemporary">
+            <article class="plan-card" data-council-verification-url="" data-plan-title="Harbor View 3-Bedroom House Plan EDP-002" data-plan-id="EDP-002" data-product-type="residential" data-bedrooms="3" data-price="1980" data-floors="1" data-style="contemporary">
               <div class="plan-photo">
-                <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80" alt="Contemporary residential home" loading="lazy" decoding="async" />
-                <span class="plan-badge">Popular plan</span>
-                <button class="quick-buy" type="button" data-plan="Harbor View, 3-bedroom house plan" data-price="K 1,980">Quick Buy</button>
+                <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80" srcset="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=480&q=80 480w, https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=720&q=80 720w, https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80 900w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 980px) calc(50vw - 24px), (max-width: 1232px) calc(33vw - 20px), 380px" alt="Contemporary residential home" loading="lazy" decoding="async" />
+                <span class="plan-badge">House plan</span>
               </div>
               <div class="plan-body">
                 <h3 class="plan-title">Harbor View 3-Bedroom House Plan · ID EDP-002</h3>
-                <span class="verification-status">Verification pending</span>
                 <span class="product-type-badge">Residential</span>
                 <div class="plan-action-buttons">
                   <button class="plan-action-button" type="button" data-plan-action="favorite" aria-pressed="false">Save plan</button>
                   <button class="plan-action-button" type="button" data-plan-action="compare" aria-pressed="false">Add to compare</button>
                 </div>
+                <a class="council-verification-card-link" href="?page=council">Verify with council</a>
                 <div class="plan-price-row">
                   <span class="plan-price">From K 1,980</span>
                   <div class="plan-rating" data-rating-id="EDP-002" role="group" aria-label="Rate Harbor View"></div>
@@ -365,20 +381,19 @@
               </div>
             </article>
 
-            <article class="plan-card" data-plan-title="Maple Grove 5-Bedroom House Plan EDP-003" data-plan-id="EDP-003" data-product-type="residential" data-bedrooms="5" data-price="3240" data-floors="2" data-style="family">
+            <article class="plan-card" data-council-verification-url="" data-plan-title="Maple Grove 5-Bedroom House Plan EDP-003" data-plan-id="EDP-003" data-product-type="residential" data-bedrooms="5" data-price="3240" data-floors="2" data-style="family">
               <div class="plan-photo">
-                <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=900&q=80" alt="Family home with wide front porch" loading="lazy" decoding="async" />
-                <span class="plan-badge">Family favourite</span>
-                <button class="quick-buy" type="button" data-plan="Maple Grove, 5-bedroom house plan" data-price="K 3,240">Quick Buy</button>
+                <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=900&q=80" srcset="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=480&q=80 480w, https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=720&q=80 720w, https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=900&q=80 900w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 980px) calc(50vw - 24px), (max-width: 1232px) calc(33vw - 20px), 380px" alt="Family home with wide front porch" loading="lazy" decoding="async" />
+                <span class="plan-badge">House plan</span>
               </div>
               <div class="plan-body">
                 <h3 class="plan-title">Maple Grove 5-Bedroom House Plan · ID EDP-003</h3>
-                <span class="verification-status">Verification pending</span>
                 <span class="product-type-badge">Residential</span>
                 <div class="plan-action-buttons">
                   <button class="plan-action-button" type="button" data-plan-action="favorite" aria-pressed="false">Save plan</button>
                   <button class="plan-action-button" type="button" data-plan-action="compare" aria-pressed="false">Add to compare</button>
                 </div>
+                <a class="council-verification-card-link" href="?page=council">Verify with council</a>
                 <div class="plan-price-row">
                   <span class="plan-price">From K 3,240</span>
                   <div class="plan-rating" data-rating-id="EDP-003" role="group" aria-label="Rate Maple Grove"></div>
@@ -394,6 +409,13 @@
                 </div>
               </div>
             </article>
+          </div>
+          <div class="featured-see-all">
+            <a class="featured-see-all-link" href="?page=marketplace">See all plans <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="plans-pagination" id="plans-pagination" hidden>
+            <button class="load-more-plans" id="load-more-plans" type="button">Load more plans</button>
+            <p class="plans-load-status" id="plans-load-status" role="status" aria-live="polite"></p>
           </div>
         </div>
       </section>
@@ -443,13 +465,55 @@
         <div class="container">
           <div class="upload-box">
             <h3 id="upload-title">Upload a Plan &amp; Details</h3>
-            <p>Enter the plan details, add a photo of the house, and attach the plan files for your listing preview. Listings are saved in this browser; online publishing is not connected.</p>
+            <p id="upload-persistence-note">Enter the plan details, add a photo of the house, and attach the plan files for your listing preview. Listings are saved in this browser; online publishing is not connected.</p>
             <p class="verification-notice">New listings start as Verification pending. Their licensing and approval documents must be checked against the requirements of the relevant authorities before they can be advertised as verified.</p>
+
+            <section class="seller-plan-card" aria-labelledby="seller-plan-title">
+              <div class="seller-plan-topline">
+                <span class="seller-plan-badge">FREE</span>
+                <span>Available now</span>
+              </div>
+              <div class="seller-plan-price">
+                <strong>K0</strong>
+                <span>no upfront fee for this plan</span>
+              </div>
+              <p id="seller-plan-title">Nothing up front. Start selling your house plans and keep 80% of every completed sale.</p>
+
+              <div class="seller-plan-features">
+                <div><span aria-hidden="true">⌂</span><p>Unlimited plan listings and house plan uploads</p></div>
+                <div><span aria-hidden="true">%</span><p>You set the price on every house plan</p></div>
+                <div><span aria-hidden="true">◆</span><p>A professional profile for your design studio</p></div>
+                <div><span aria-hidden="true">▤</span><p>Sales records and withdrawal receipts</p></div>
+                <div><span aria-hidden="true">▭</span><p>MTN, Airtel and Zamtel wallet withdrawals, plus direct bank transfers</p></div>
+                <div><span aria-hidden="true">▦</span><p>Sales and earnings tracking on your dashboard</p></div>
+                <div><span aria-hidden="true">⚑</span><p>Copyright reporting for stolen uploads</p></div>
+              </div>
+
+              <div class="seller-split-heading">
+                <strong>How earnings are shared</strong>
+                <span>Every completed plan sale</span>
+              </div>
+              <div class="seller-split-grid">
+                <div class="seller-share">
+                  <strong>80%</strong>
+                  <span>You keep</span>
+                  <p id="seller-estimated-earnings">Enter a price to estimate K0.00</p>
+                </div>
+                <div class="platform-share">
+                  <strong>20%</strong>
+                  <span>Expertise task</span>
+                  <p id="platform-estimated-share">Platform share: K0.00</p>
+                </div>
+              </div>
+
+              <p class="seller-plan-footnote"><span aria-hidden="true">✓</span> Free for sellers today. You pay nothing unless a completed sale is confirmed.</p>
+              <button class="seller-plan-button" type="button" id="seller-start-button">Start selling for free <span aria-hidden="true">→</span></button>
+            </section>
 
             <div class="listing-fields-grid" aria-label="House plan listing details">
               <div class="dimension-field listing-field-wide">
                 <label for="listing-title">Plan title</label>
-                <input id="listing-title" type="text" placeholder="e.g. Modern 4-bedroom family house" required />
+                <input id="listing-title" type="text" placeholder="e.g. Modern 4-bedroom family house" autocomplete="off" required />
               </div>
               <div class="dimension-field">
                 <label for="listing-product-type">Product type</label>
@@ -502,6 +566,11 @@
                 <input id="plot-width" type="number" min="0.01" step="0.01" placeholder="e.g. 15" required />
               </div>
               <div class="dimension-field listing-field-wide">
+                <div class="form-group">
+                  <label for="listing-council-verification-url">Council verification link</label>
+                  <input id="listing-council-verification-url" type="url" placeholder="https://official-council-site.example/verify" />
+                  <small class="field-hint">Add the official council or authority page buyers can use to check the plan. Do not enter the council's home page unless it links directly to the verification result.</small>
+                </div>
                 <label for="listing-description">Plan description</label>
                 <textarea id="listing-description" rows="3" placeholder="Describe the layout, included drawings, and key features" required></textarea>
               </div>
@@ -544,34 +613,169 @@
             <div class="upload-submit" hidden>
               <button id="submit-upload" type="button" class="btn btn-primary">Submit upload</button>
             </div>
+
+            <section class="seller-listings" id="seller-listings" aria-labelledby="seller-listings-title" hidden>
+              <h4 id="seller-listings-title">My submitted plans</h4>
+              <div class="seller-listings-list" id="seller-listings-list"></div>
+              <p class="seller-listings-status" id="seller-listings-status" role="status" aria-live="polite"></p>
+            </section>
           </div>
         </div>
       </section>
 
-      <section class="auth-section" id="account" aria-labelledby="account-title">
-        <div class="container auth-shell">
-          <div class="auth-left">
-            <span class="eyebrow">Member access</span>
-            <h3 id="account-title">Your account for buying and selling plans.</h3>
-            <p>
-              Join Expertise Design Plans to save favourite designs, manage plan listings, and contact sellers.
-            </p>
-
-            <ul class="auth-list">
-              <li>Save and compare house plans</li>
-              <li>Mobile money payment options</li>
-              <li>Buyer and plan-seller profiles</li>
-            </ul>
+      <section class="plan-detail-page" data-page-view="plan" aria-labelledby="plan-detail-title">
+        <div class="container plan-detail-shell">
+          <a class="account-detail-back" href="?page=marketplace">← Back to marketplace</a>
+          <div class="plan-detail-grid">
+            <div class="plan-detail-media">
+              <div class="plan-detail-gallery" aria-label="Plan images">
+                <img id="plan-detail-main-image" src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=85" alt="Modern house exterior" />
+              </div>
+              <div class="plan-floor-preview">
+                <span>Floor-plan preview</span>
+                <div class="floor-preview-drawing" aria-label="Sample floor plan preview">
+                  <b>Living</b><b>Kitchen</b><b>Bed 1</b><b>Bed 2</b>
+                </div>
+              </div>
+            </div>
+            <aside class="plan-detail-buy-panel">
+              <span class="contact-eyebrow">Featured design</span>
+              <h1 id="plan-detail-title">4-Bedroom Family Villa</h1>
+              <strong class="plan-detail-price">K 1,900</strong>
+              <table class="plan-spec-table"><tbody>
+                <tr><th>Bedrooms</th><td>4</td></tr>
+                <tr><th>Bathrooms</th><td>3</td></tr>
+                <tr><th>Floor area</th><td>199 m²</td></tr>
+                <tr><th>Floors</th><td>1</td></tr>
+                <tr><th>Files</th><td>PDF + DWG</td></tr>
+              </tbody></table>
+              <div class="council-verification-panel">
+                <span>Check before purchase</span>
+                <p>Open the relevant council portal to confirm the approval or registration status yourself.</p>
+                <a id="plan-council-verification-link" href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true">Verify with council</a>
+              </div>
+              <button class="plan-detail-buy-button" type="button" id="plan-detail-buy" disabled>Quick Buy unavailable for this listing</button>
+              <div class="plan-seller-card">
+                <span class="plan-seller-avatar">EP</span>
+                <div><strong>Expertise House Plans</strong><small>Marketplace seller</small></div>
+              </div>
+            </aside>
           </div>
+        </aside>
+      </section>
+
+      <section class="council-verification-page" data-page-view="council" aria-labelledby="council-verification-title">
+        <div class="container council-verification-shell">
+          <div class="council-page-navigation">
+            <a class="council-back-link" href="?page=marketplace"><span aria-hidden="true">←</span><span>Back to marketplace</span></a>
+            <span class="council-before-purchase">Before purchase</span>
+          </div>
+          <h1 id="council-verification-title">Council drawing verification</h1>
+          <p>Use the plan reference and the official local authority verification portal to check the submitted drawings.</p>
+          <form class="council-verification-form" id="council-verification-form">
+            <div class="form-group">
+              <label for="council-plan-reference">Plan reference or ID</label>
+              <input id="council-plan-reference" type="text" placeholder="e.g. EDP-001" />
+            </div>
+            <p class="council-verification-status" id="council-verification-status" role="status" aria-live="polite">No official council URL is attached to this plan yet.</p>
+            <a class="btn btn-primary council-official-link" id="council-official-link" href="#" aria-disabled="true">Official council verification portal</a>
+          </form>
+        </div>
+      </section>
+
+      <section class="policy-page" data-page-view="faq terms privacy refund" aria-labelledby="policy-page-title">
+        <div class="container policy-shell">
+          <a class="account-detail-back" href="?page=contact">← Back to support</a>
+          <span class="contact-eyebrow">Support</span>
+          <h1 id="policy-page-title">Frequently Asked Questions</h1>
+          <div class="policy-list" id="policy-draft-list">
+            <details open><summary>How do I buy a house plan?</summary><p>Choose a plan, review the specifications, then use the approved purchase flow to confirm payment and delivery.</p></details>
+            <details><summary>Are plan files locked before payment?</summary><p>Plan downloads remain unavailable until payment is confirmed.</p></details>
+            <details><summary>Can I list my own design?</summary><p>Yes. Submit it through Upload. New listings remain pending until an administrator reviews them.</p></details>
+          </div>
+        </div>
+      </section>
+
+      <section class="auth-section" id="account" data-page-view="account" aria-labelledby="account-title">
+        <div class="container auth-shell">
+          <aside class="auth-left account-sidebar" aria-label="Account dashboard">
+            <div class="account-profile">
+              <button class="account-avatar account-avatar-edit" id="account-avatar-edit" type="button" aria-label="Change profile photo" title="Change profile photo">EP</button>
+              <div>
+                <strong id="account-title">House Plan Member</strong>
+                <span id="account-role-label">Plan buyer / seller</span>
+                <span class="account-verification-status" id="account-verification-status" hidden>Designer verification pending</span>
+                <button class="account-photo-edit-link" id="account-photo-edit-link" type="button">Change photo</button>
+              </div>
+            </div>
+
+            <nav class="account-menu" aria-label="Account sections">
+              <span class="account-menu-label">STUDIO</span>
+              <button class="account-menu-item active" type="button" data-account-view="overview" aria-label="Overview"><span aria-hidden="true">▦</span><span class="account-menu-text">Overview</span></button>
+              <button class="account-menu-item" type="button" data-account-view="saved" aria-label="Saved plans"><span aria-hidden="true">♡</span><span class="account-menu-text">Saved plans</span></button>
+              <button class="account-menu-item" type="button" data-account-view="listings" aria-label="My listings"><span aria-hidden="true">⇧</span><span class="account-menu-text">My listings</span></button>
+
+              <span class="account-menu-label">MONEY</span>
+              <a class="account-menu-item" href="?page=purchases" aria-label="Purchases"><span aria-hidden="true">▥</span><span class="account-menu-text">Purchases</span></a>
+              <a class="account-menu-item" href="?page=wallet" aria-label="Wallet"><span aria-hidden="true">▭</span><span class="account-menu-text">Wallet</span></a>
+              <a class="account-menu-item" href="?page=receipts" aria-label="Receipts"><span aria-hidden="true">▤</span><span class="account-menu-text">Receipts</span></a>
+
+              <span class="account-menu-label">ACCOUNT</span>
+              <button class="account-menu-item" type="button" data-account-view="profile" aria-label="Profile and settings"><span aria-hidden="true">◉</span><span class="account-menu-text">Profile &amp; settings</span></button>
+              <a class="account-menu-item" id="admin-account-link" href="?page=admin" aria-label="Administration" hidden><span aria-hidden="true">▦</span><span class="account-menu-text">Administration</span></a>
+              <a class="account-menu-item" href="?page=marketplace" aria-label="Marketplace"><span aria-hidden="true">⌂</span><span class="account-menu-text">Marketplace</span></a>
+              <button class="account-menu-item account-logout" id="account-logout" type="button" aria-label="Log out"><span aria-hidden="true">↪</span><span class="account-menu-text">Log out</span></button>
+            </nav>
+          </aside>
 
           <div class="auth-panel">
-            <div class="auth-tabs" aria-label="Authentication tabs">
-              <button class="auth-tab active" type="button">Register</button>
-              <button class="auth-tab" type="button">Login</button>
+            <section class="profile-settings-panel" id="profile-settings-panel" hidden aria-labelledby="profile-settings-title">
+              <div class="profile-settings-header">
+                <div>
+                  <span class="contact-eyebrow">Account</span>
+                  <h3 id="profile-settings-title">Profile &amp; settings</h3>
+                </div>
+              </div>
+              <div class="profile-photo-row">
+                <div class="profile-photo-preview" id="profile-photo-preview" aria-label="Profile photo preview">EP</div>
+                <label class="profile-photo-control" for="profile-photo-input">
+                  <span>Change profile photo</span>
+                  <input id="profile-photo-input" type="file" accept="image/jpeg,image/png,image/webp" />
+                </label>
+              </div>
+              <form class="profile-settings-form" id="profile-settings-form">
+                <div class="form-row">
+                  <div class="form-group"><label for="profile-first-name">First name</label><input id="profile-first-name" type="text" autocomplete="given-name" /></div>
+                  <div class="form-group"><label for="profile-last-name">Last name</label><input id="profile-last-name" type="text" autocomplete="family-name" /></div>
+                </div>
+                <div class="form-row profile-phone-row">
+                  <div class="profile-phone-fields">
+                    <div class="form-group"><label for="profile-phone-country">Country code</label><select id="profile-phone-country" autocomplete="tel-country-code"></select></div>
+                    <div class="form-group"><label for="profile-phone">Phone number</label><input id="profile-phone" type="tel" autocomplete="tel" /></div>
+                  </div>
+                  <div class="form-group"><label for="profile-email">Email address</label><input id="profile-email" type="email" autocomplete="email" /></div>
+                </div>
+                <button class="btn btn-primary" type="submit">Save profile</button>
+                <p class="small-text" id="profile-settings-status" role="status" aria-live="polite"></p>
+              </form>
+            </section>
+
+            <div class="account-overview" id="account-overview">
+              <article class="account-stat">
+                <span>Saved plans</span>
+                <strong id="account-saved-count">0</strong>
+              </article>
+              <article class="account-stat">
+                <span>My listings</span>
+                <strong id="account-listing-count">0</strong>
+              </article>
+              <article class="account-stat">
+                <span>Plan purchases</span>
+                <strong id="account-purchase-count">0</strong>
+              </article>
             </div>
 
             <div class="auth-card active">
-              <h3>Create account</h3>
               <form>
                 <div class="form-row">
                   <div class="form-group">
@@ -810,7 +1014,8 @@
 
                 <div class="form-group">
                   <label for="register-password">Password</label>
-                  <input id="register-password" type="password" placeholder="Create password" required />
+                  <input id="register-password" type="password" placeholder="Create password" minlength="8" autocomplete="new-password" required />
+                  <small class="field-hint">Use at least 8 characters with uppercase, lowercase, a number, and a special character.</small>
                 </div>
 
                 <div class="form-group">
@@ -822,7 +1027,40 @@
                   </select>
                 </div>
 
+                <fieldset class="designer-verification" id="designer-verification" hidden>
+                  <legend>Designer verification application</legend>
+                  <p>Submit professional details for review. An account is not verified until the documents and registration credentials are approved.</p>
+
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="designer-firm">Studio / firm name</label>
+                      <input id="designer-firm" type="text" placeholder="Your practice name" />
+                    </div>
+                    <div class="form-group">
+                      <label for="designer-registration">Professional registration number</label>
+                      <input id="designer-registration" type="text" placeholder="Registration or licence number" />
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="designer-portfolio">Portfolio or website</label>
+                    <input id="designer-portfolio" type="url" placeholder="https://" />
+                  </div>
+
+                  <div class="designer-document-grid">
+                    <label for="designer-id-document">
+                      <span>Identity document</span>
+                      <input id="designer-id-document" type="file" accept=".pdf,image/*" />
+                    </label>
+                    <label for="designer-qualification-document">
+                      <span>Qualification / registration certificate</span>
+                      <input id="designer-qualification-document" type="file" accept=".pdf,image/*" />
+                    </label>
+                  </div>
+                </fieldset>
+
                 <button type="submit" class="btn btn-primary">Register now</button>
+                <p class="auth-mode-switch"><span>Already have an account?</span> <button type="button" id="show-login-card">Sign in</button></p>
                 <p class="small-text" id="register-status" role="status" aria-live="polite"></p>
               </form>
             </div>
@@ -841,6 +1079,7 @@
                 </div>
 
                 <button type="submit" class="btn btn-primary">Log in</button>
+                <p class="auth-mode-switch"><span>New to Expertise House Plans?</span> <button type="button" id="show-register-card">Create account</button></p>
 
                 <p class="small-text" id="login-status" role="status" aria-live="polite">
                   Need help accessing your account? Use your registered email, phone number, or wallet-linked contact details for recovery.
@@ -851,41 +1090,267 @@
         </div>
       </section>
 
-      <section id="contact" class="contact-page" data-page-view="contact" aria-labelledby="contact-title">
-        <div class="container">
-          <div class="contact-layout">
-            <div class="contact-intro">
-              <span class="contact-eyebrow">Expertise Design Plans · Lusaka</span>
-              <h1 id="contact-title">Let’s talk about your plans.</h1>
-              <p>Reach our team about a house plan, a listing, or a purchase. Choose the contact method that works best for you.</p>
+      <section class="account-detail-page" data-page-view="purchases" aria-labelledby="purchases-page-title">
+        <div class="container account-detail-shell">
+          <a class="account-detail-back" href="?page=marketplace">← Back</a>
+          <div class="account-detail-header">
+            <div>
+              <span class="contact-eyebrow">Account · Money</span>
+              <h1 id="purchases-page-title">Plan purchases</h1>
             </div>
+            <span class="account-detail-count" id="purchases-detail-count">0 purchases</span>
+          </div>
+          <div class="account-detail-grid" id="purchases-detail-list">
+            <div class="account-detail-empty">No house plan purchases yet.</div>
+          </div>
+        </div>
+      </section>
 
-            <div class="contact-grid" aria-label="Contact options and details">
-              <a class="contact-card" href="mailto:Expertisedesignplans@gmail.com">
-                <span class="contact-card-label">Email</span>
-                <strong class="contact-card-value">Expertisedesignplans@gmail.com</strong>
-                <span class="contact-card-action">Send an email</span>
+      <section class="account-detail-page" data-page-view="wallet" aria-labelledby="wallet-page-title">
+        <div class="container account-detail-shell">
+          <a class="account-detail-back" href="?page=marketplace">← Back</a>
+          <div class="account-detail-header">
+            <div>
+              <span class="contact-eyebrow">Account · Money</span>
+              <h1 id="wallet-page-title">Wallet</h1>
+            </div>
+            <span class="account-detail-count">ZMW</span>
+          </div>
+          <div class="wallet-dashboard">
+            <section class="wallet-balance-panel" aria-label="Wallet balance">
+              <div class="wallet-balance-head">
+                <span>Available balance</span>
+                <span class="wallet-status"><i aria-hidden="true"></i> Ready</span>
+              </div>
+              <strong class="wallet-balance-value">K 0.00</strong>
+              <p>Plan seller earnings and confirmed purchases are shown here.</p>
+              <div class="wallet-actions">
+                <button class="wallet-action-primary" type="button" id="wallet-add-funds">Add funds</button>
+                <button class="wallet-action-secondary" type="button" id="wallet-withdraw">Withdraw</button>
+              </div>
+              <p class="wallet-action-status" id="wallet-action-status" role="status" aria-live="polite"></p>
+            </section>
+
+            <aside class="wallet-pending-panel">
+              <div class="wallet-panel-heading">
+                <span>Pending</span>
+                <strong>K 0.00</strong>
+              </div>
+              <div class="wallet-ring" aria-label="No pending payments">
+                <span>0</span>
+                <small>Payments</small>
+              </div>
+            </aside>
+
+            <section class="wallet-method-panel">
+              <div class="wallet-section-heading">
+                <div>
+                  <span>Payment methods</span>
+                  <h2>Linked wallets</h2>
+                </div>
+                <button type="button" id="wallet-add-method">Add new</button>
+              </div>
+              <div class="wallet-method-list">
+                <article class="wallet-method-item">
+                  <span class="wallet-provider-icon wallet-provider-airtel" aria-label="Airtel Money"><img src="https://logo.wine/a/logo/Airtel_Africa/Airtel_Africa-Logo.wine.svg" alt="Airtel Money" /></span>
+                  <div><strong>Airtel Money</strong><small>Not linked</small></div>
+                  <button type="button">Connect</button>
+                </article>
+                <article class="wallet-method-item">
+                  <span class="wallet-provider-icon wallet-provider-mtn" aria-label="MTN MoMo"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#ffc400"/><circle cx="22" cy="22" r="14.5" fill="#fff"/><text x="22" y="25.5" text-anchor="middle" fill="#111" font-family="Arial,sans-serif" font-size="8.5" font-weight="900">MTN</text></svg></span>
+                  <div><strong>MTN MoMo</strong><small>Not linked</small></div>
+                  <button type="button">Connect</button>
+                </article>
+                <article class="wallet-method-item">
+                  <span class="wallet-provider-icon wallet-provider-zamtel" aria-label="Zamtel Money"><img src="https://www.zamtel.zm/images/zamtelmoneylogo.jpg" alt="Zamtel Money" /></span>
+                  <div><strong>Zamtel Money</strong><small>Not linked</small></div>
+                  <button type="button">Connect</button>
+                </article>
+              </div>
+            </section>
+
+            <section class="wallet-activity-panel">
+              <div class="wallet-section-heading">
+                <div>
+                  <span>Recent activity</span>
+                  <h2>Transactions</h2>
+                </div>
+              </div>
+              <div class="wallet-earnings-chart" aria-label="Earnings activity chart">
+                <span style="height: 22%" title="Week 1"></span><span style="height: 38%" title="Week 2"></span><span style="height: 31%" title="Week 3"></span><span style="height: 52%" title="Week 4"></span><span style="height: 68%" title="Week 5"></span><span style="height: 46%" title="Week 6"></span>
+              </div>
+              <div class="wallet-transaction-list" id="wallet-transaction-list">
+                <div class="wallet-empty-activity">
+                  <span aria-hidden="true">↗</span>
+                  <div><strong>No transactions yet</strong><small>Confirmed payments and withdrawals will appear here.</small></div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section class="account-detail-page" data-page-view="receipts" aria-labelledby="receipts-page-title">
+        <div class="container account-detail-shell">
+          <a class="account-detail-back" href="?page=marketplace">← Back</a>
+          <div class="account-detail-header">
+            <div>
+              <span class="contact-eyebrow">Account · Money</span>
+              <h1 id="receipts-page-title">Receipts</h1>
+            </div>
+            <span class="account-detail-count" id="receipts-detail-count">0 receipts</span>
+          </div>
+          <div class="account-detail-grid" id="receipts-detail-list">
+            <div class="account-detail-empty">Payment receipts will appear here after confirmation.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="admin-page" data-page-view="admin" aria-labelledby="admin-page-title">
+        <div class="container admin-shell">
+          <div class="admin-header">
+            <div>
+              <span class="contact-eyebrow">Administration · Database</span>
+              <h1 id="admin-page-title">Database administration</h1>
+              <p>View application records stored in Supabase.</p>
+            </div>
+            <button class="admin-refresh-button" id="admin-refresh" type="button" hidden>Refresh</button>
+          </div>
+
+          <div class="admin-access" id="admin-access" role="status" aria-live="polite">
+            <strong>Administrator access required</strong>
+            <p>Sign in with an administrator account to view database records.</p>
+          </div>
+
+          <div class="admin-console" id="admin-console" hidden>
+            <div class="admin-toolbar">
+              <label class="admin-table-picker">
+                <span>Table</span>
+                <select id="admin-table-select">
+                  <option value="profiles">Profiles</option>
+                  <option value="listings">Listings</option>
+                  <option value="saved_plans">Saved plans</option>
+                  <option value="plan_ratings">Plan ratings</option>
+                  <option value="purchases">Purchases</option>
+                  <option value="designer_verifications">Designer verifications</option>
+                  <option value="site_reviews">Site reviews</option>
+                </select>
+              </label>
+              <label class="admin-search">
+                <span>Search records</span>
+                <input id="admin-search-input" type="search" placeholder="Search visible fields" autocomplete="off" />
+              </label>
+              <span class="admin-record-count" id="admin-record-count">0 records</span>
+            </div>
+            <div class="admin-table-wrap" id="admin-table-wrap">
+              <table class="admin-table" id="admin-table">
+                <thead></thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <p class="admin-status" id="admin-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-page" data-page-view="contact" aria-label="Contact and support">
+        <div class="container contact-container">
+          <div class="contact-main-grid">
+            <section class="contact-about-panel">
+              <span class="contact-eyebrow">Expertise House Plans · Lusaka</span>
+              <h2>Plan support, made simple.</h2>
+              <p>Get help with house plans, listings, payments, and custom design enquiries.</p>
+
+              <a class="contact-email-link" href="mailto:Expertisedesignplans@gmail.com?subject=House%20Plan%20Enquiry" aria-label="Email Expertise House Plans">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></svg>
+                <span>
+                  <small>Email us</small>
+                  <strong>Expertisedesignplans@gmail.com</strong>
+                </span>
+                <b aria-hidden="true">↗</b>
               </a>
+            </section>
 
-              <a class="contact-card" href="https://wa.me/260774613994" target="_blank" rel="noreferrer">
-                <span class="contact-card-label">WhatsApp</span>
-                <strong class="contact-card-value">+260 774 613 994</strong>
-                <span class="contact-card-action">Start a conversation</span>
-              </a>
+            <aside class="contact-support-panel" aria-label="Support and company information">
+              <div class="contact-info-column">
+                <h3>Support</h3>
+                <a href="?page=faq">Frequently Asked Questions</a>
+                <a href="#account">For Affiliates</a>
+                <a href="#account">Refer a friend</a>
+                <a href="?page=terms">Terms and Conditions</a>
+                <a href="?page=privacy">Privacy Policy</a>
+                <a href="?page=terms">Terms of Service</a>
+                <a href="?page=refund">Refund Policy</a>
+              </div>
 
-              <a class="contact-card" href="tel:+260774613994">
-                <span class="contact-card-label">Phone</span>
-                <strong class="contact-card-value">+260 774 613 994</strong>
-                <span class="contact-card-action">Call our team</span>
-              </a>
+              <div class="contact-info-column">
+                <h3>About</h3>
+                <p>Expertise House Plans provides Africa-market-tailored house designs, practical layouts, competitive pricing, and flexible customisation options.</p>
+              </div>
+            </aside>
+          </div>
 
-              <div class="contact-card contact-fact">
-                <span class="contact-card-label">Visit</span>
-                <strong class="contact-card-value">Lusaka, Zambia</strong>
-                <span class="contact-card-action">Mobile money and bank transfer accepted</span>
+          <div class="contact-feature-grid">
+            <article class="contact-feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /><circle cx="12" cy="15.5" r="1" /></svg>
+              <div><h3>Secure payment</h3><p>Mobile money and direct bank transfers are accepted.</p></div>
+            </article>
+
+            <article class="contact-feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 13V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8l8 8 8-8Z" /><circle cx="8.5" cy="7.5" r="1" /></svg>
+              <div><h3>Refer a friend</h3><p>Share our house plans and design services.</p></div>
+            </article>
+          </div>
+
+          <section class="review-panel" aria-labelledby="review-panel-title">
+            <div class="review-panel-header">
+              <div>
+                <span class="contact-eyebrow">Customer feedback</span>
+                <h2 id="review-panel-title">Visitor reviews</h2>
+              </div>
+              <div class="review-summary">
+                <strong id="review-average">0.0</strong>
+                <span id="review-stars" aria-label="Average rating">☆☆☆☆☆</span>
+                <small id="review-count">0 reviews</small>
               </div>
             </div>
-          </div>
+
+            <div class="review-layout">
+              <form class="review-form" id="review-form" novalidate>
+                <h3>Share your experience</h3>
+                <div class="form-group">
+                  <label for="review-name">Your name</label>
+                  <input id="review-name" type="text" maxlength="60" placeholder="Enter your name" required />
+                </div>
+
+                <fieldset class="review-rating-field">
+                  <legend>Your rating</legend>
+                  <div class="review-rating-options">
+                    <input id="review-rating-1" type="radio" name="review-rating" value="1" required />
+                    <label for="review-rating-1" aria-label="1 star">★</label>
+                    <input id="review-rating-2" type="radio" name="review-rating" value="2" />
+                    <label for="review-rating-2" aria-label="2 stars">★</label>
+                    <input id="review-rating-3" type="radio" name="review-rating" value="3" />
+                    <label for="review-rating-3" aria-label="3 stars">★</label>
+                    <input id="review-rating-4" type="radio" name="review-rating" value="4" />
+                    <label for="review-rating-4" aria-label="4 stars">★</label>
+                    <input id="review-rating-5" type="radio" name="review-rating" value="5" />
+                    <label for="review-rating-5" aria-label="5 stars">★</label>
+                  </div>
+                </fieldset>
+
+                <div class="form-group">
+                  <label for="review-message">Your review</label>
+                  <textarea id="review-message" rows="5" maxlength="500" placeholder="Tell us about your experience" required></textarea>
+                </div>
+
+                <button class="btn btn-primary" type="submit">Post review</button>
+                <p class="review-status" id="review-status" role="status" aria-live="polite"></p>
+              </form>
+
+              <div class="review-list" id="review-list" aria-live="polite"></div>
+            </div>
+          </section>
         </div>
       </section>
     </main>
@@ -893,7 +1358,7 @@
     <footer>
       <div class="container footer-inner">
         <div class="footer-meta">
-          <span class="rights">© 2026 Expertise Design Plans. All rights reserved.</span>
+          <span class="rights">© Expertise House Plans. All rights reserved.</span>
         </div>
         <span class="made-by">Developed by Seth Tech</span>
       </div>
@@ -915,17 +1380,26 @@
 
       <p><strong>Select a payment method</strong></p>
       <div class="payment-methods">
-        <label class="payment-method"><input type="radio" name="payment-method" value="Airtel Money" /> Airtel Money</label>
-        <label class="payment-method"><input type="radio" name="payment-method" value="MTN Mobile Money" /> MTN Mobile Money</label>
-        <label class="payment-method"><input type="radio" name="payment-method" value="Zamtel Money" /> Zamtel Money</label>
-        <label class="payment-method"><input type="radio" name="payment-method" value="Bank transfer" /> Bank transfer</label>
+        <label class="payment-method"><input type="radio" name="payment-method" value="Airtel Money" /><span class="payment-provider-icon payment-provider-airtel"><img src="https://logo.wine/a/logo/Airtel_Africa/Airtel_Africa-Logo.wine.svg" alt="Airtel Money" /></span> <span>Airtel Money</span></label>
+        <label class="payment-method"><input type="radio" name="payment-method" value="MTN Mobile Money" /><span class="payment-provider-icon payment-provider-mtn" aria-hidden="true"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="21" fill="#ffc400"/><circle cx="22" cy="22" r="14.5" fill="#fff"/><text x="22" y="25.5" text-anchor="middle" fill="#111" font-family="Arial,sans-serif" font-size="8.5" font-weight="900">MTN</text></svg></span> <span>MTN Mobile Money</span></label>
+        <label class="payment-method"><input type="radio" name="payment-method" value="Zamtel Money" /><span class="payment-provider-icon payment-provider-zamtel"><img src="https://www.zamtel.zm/images/zamtelmoneylogo.jpg" alt="Zamtel Money" /></span> <span>Zamtel Money</span></label>
+        <label class="payment-method"><input type="radio" name="payment-method" value="Bank transfer" /><span class="payment-bank-icon" aria-hidden="true">▦</span> <span>Bank transfer</span></label>
       </div>
 
-      <p class="payment-notice">Your selection will be sent to our team on WhatsApp to confirm payment instructions. This page does not process payments.</p>
+      <div class="mobile-money-number-field" id="mobile-money-number-field" hidden>
+        <label for="mobile-money-number">Mobile money number</label>
+        <input id="mobile-money-number" type="tel" inputmode="tel" autocomplete="tel" maxlength="13" placeholder="" value="+260" />
+        <small id="mobile-money-number-hint"></small>
+      </div>
+
+      <p class="payment-notice">Your request will be sent to our team on WhatsApp. Plan files remain locked until payment is confirmed.</p>
       <button class="btn btn-primary" id="continue-payment" type="button">Continue on WhatsApp</button>
       <p class="payment-status" id="payment-status" role="status" aria-live="polite"></p>
     </dialog>
 
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
     <script src="script.js"></script>
   </body>
 </html>
+ 
